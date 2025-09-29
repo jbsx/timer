@@ -64,6 +64,7 @@ class Pomodoro(QLabel):
 
 def main():
     app = QApplication(sys.argv)
+    app.setDesktopFileName("pomodoro")
     pip = Pomodoro()
     sys.exit(app.exec_())
 
